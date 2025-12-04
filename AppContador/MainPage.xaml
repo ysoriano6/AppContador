@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppContador.MainPage"
+             Title="Contador"
+             Shell.BackgroundColor="Red"
+             Shell.TitleColor="White"
+             BackgroundColor="Red"
+             >
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="0"
+            Spacing="25"
+            Background="Black"
+            HeightRequest="500"
+            VerticalOptions="CenterAndExpand"
+            >
+
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                >
+
+                <VerticalStackLayout
+                    Padding="5"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    >
+
+                    <Image
+                        x:Name="img1"
+                        Source="santoslaguna.png"
+                        WidthRequest="150"
+                        HeightRequest="150" 
+                    />
+
+                    <Picker x:Name="PickerOpciones1"
+                            Title="Equipos\/"
+                            HorizontalTextAlignment="Center"
+                            FontSize="25"
+                            FontAttributes="Bold"
+                            >
+                        <Picker.Items>
+                            <x:String>America</x:String>
+                            <x:String>Atlas</x:String>
+                            <x:String>Chivas</x:String>
+                            <x:String>Cruz Azul</x:String>
+                            <x:String>Juarez</x:String>
+                            <x:String>Leon</x:String>
+                            <x:String>Mazatlan</x:String>
+                            <x:String>Necaxa</x:String>
+                            <x:String>Pachuca</x:String>
+                            <x:String>Puebla</x:String>
+                            <x:String>Pumas</x:String>
+                            <x:String>Queretaro</x:String>
+                            <x:String>Rayados</x:String>
+                            <x:String>San Luiz</x:String>
+                            <x:String>Santos Laguna</x:String>
+                            <x:String>Toluca</x:String>
+                            <x:String>Xolos de Tijuana</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <Label
+                        x:Name="lblContador1"
+                        Text="0"
+                        FontSize="32"
+                        Padding="40"
+                        HorizontalOptions="Center"
+                        BackgroundColor="LightSlateGray"
+                     />
+
+                    <Grid 
+                        Padding="10"
+                        HorizontalOptions="Center"
+                        
+                        >
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="60"/>
+                            <ColumnDefinition Width="60"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Button 
+                            x:Name="btnSumar1"
+                            Background="Green"
+                            Text="/\"
+                            Grid.Column="0"
+                            HorizontalOptions="Fill"
+                            VerticalOptions="Fill"
+                            Clicked="btnSumar1_Clicked"
+                            CornerRadius="90"
+                            />
+
+                        <Button
+                            x:Name="btnRestar1"
+                            Background="Red"
+                            Text="\/"
+                            Grid.Column="1"
+                            HorizontalOptions="Fill"
+                            VerticalOptions="Fill"
+                            Clicked="btnRestar1_Clicked"
+                            CornerRadius="90"
+                            />
+                    </Grid>
+                    
+                    
+                </VerticalStackLayout>
+
+                <VerticalStackLayout
+                    Padding="5"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    >
+
+                    <Image
+                        x:Name="img2"
+                        Source="santoslaguna.png"
+                        WidthRequest="150"
+                        HeightRequest="150" 
+/>
+
+                    <Picker x:Name="PickerOpciones2"
+                            Title="Equipos\/"
+                            HorizontalTextAlignment="Center"
+                            FontSize="25"
+                            FontAttributes="Bold"
+                            >
+                        <Picker.Items>
+                            <x:String>America</x:String>
+                            <x:String>Atlas</x:String>
+                            <x:String>Chivas</x:String>
+                            <x:String>Cruz Azul</x:String>
+                            <x:String>Juarez</x:String>
+                            <x:String>Leon</x:String>
+                            <x:String>Mazatlan</x:String>
+                            <x:String>Necaxa</x:String>
+                            <x:String>Pachuca</x:String>
+                            <x:String>Puebla</x:String>
+                            <x:String>Pumas</x:String>
+                            <x:String>Queretaro</x:String>
+                            <x:String>Rayados</x:String>
+                            <x:String>San Luiz</x:String>
+                            <x:String>Santos Laguna</x:String>
+                            <x:String>Toluca</x:String>
+                            <x:String>Xolos de Tijuana</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    
+
+                    <Label
+                        x:Name="lblContador2"
+                        Text="0"
+                        FontSize="32"
+                        Padding="40"
+                        HorizontalOptions="Center"
+                        BackgroundColor="LightSlateGray"
+                    />
+
+                    <Grid 
+                        Padding="10"
+                        HorizontalOptions="Center"
+    
+    >
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="60"/>
+                            <ColumnDefinition Width="60"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Button 
+                            x:Name="btnSumar2"
+                            Background="Green"
+                            Text="/\"
+                            Grid.Column="0"
+                            HorizontalOptions="Fill"
+                            VerticalOptions="Fill"
+                            Clicked="btnSumar2_Clicked"
+                            CornerRadius="90"
+                        />
+
+                        <Button
+                            x:Name="btnRestar2"
+                            Background="Red"
+                            Text="\/"
+                            Grid.Column="1"
+                            HorizontalOptions="Fill"
+                            VerticalOptions="Fill"
+                            Clicked="btnRestar2_Clicked"
+                            CornerRadius="90"
+                        />  
+                    </Grid>
+
+                </VerticalStackLayout>
+
+            </HorizontalStackLayout>
+
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
